@@ -1,9 +1,9 @@
 {
- "checkedAt": "2026-12-03T18:31:18.323Z",
+ "checkedAt": "2026-12-03T19:53:14.069Z",
  "sources": {
   "scstrade": {
    "ok": true,
-   "detail": "66 closes 2026-10-19..2026-12-03"
+   "detail": "64 closes 2026-10-20..2026-12-04"
   },
   "psx": {
    "ok": true,
@@ -32,8 +32,8 @@
     },
     "spreadPct": 0
    },
-   "written": 1,
-   "singleSourceDays": 32
+   "written": 0,
+   "singleSourceDays": 31
   },
   "KMI-30": {
    "latest": {
@@ -52,8 +52,8 @@
     },
     "spreadPct": 0
    },
-   "written": 1,
-   "singleSourceDays": 32
+   "written": 0,
+   "singleSourceDays": 31
   }
  },
  "conflicts": []
