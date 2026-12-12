@@ -1295,3 +1295,4 @@
 {"date":"2026-12-08","close":252387.6,"sources":["scstrade"]}
 {"date":"2026-12-09","close":252698.36,"sources":["scstrade"]}
 {"date":"2026-12-10","close":251325.34,"sources":["scstrade"]}
+{"date":"2026-12-11","close":251583.33,"sources":["psx","scstrade","tradingview"]}
