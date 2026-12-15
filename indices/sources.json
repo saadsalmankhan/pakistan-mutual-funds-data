@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-15T13:04:07.088Z",
+ "checkedAt": "2026-12-15T14:21:44.622Z",
  "sources": {
   "scstrade": {
    "ok": true,
@@ -32,7 +32,7 @@
     },
     "spreadPct": 0
    },
-   "written": 2,
+   "written": 0,
    "singleSourceDays": 30
   },
   "KMI-30": {
@@ -52,7 +52,7 @@
     },
     "spreadPct": 0
    },
-   "written": 2,
+   "written": 0,
    "singleSourceDays": 30
   }
  },
