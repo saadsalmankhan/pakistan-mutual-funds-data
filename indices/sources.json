@@ -1,13 +1,13 @@
 {
- "checkedAt": "2026-12-15T14:21:44.622Z",
+ "checkedAt": "2026-12-16T07:52:21.605Z",
  "sources": {
   "scstrade": {
    "ok": true,
-   "detail": "62 closes 2026-10-31..2026-12-15"
+   "detail": "62 closes 2026-11-01..2026-12-16"
   },
   "psx": {
    "ok": true,
-   "detail": "closes for 2026-12-15"
+   "detail": "market still open on 2026-12-16: no close to compare yet"
   },
   "tradingview": {
    "ok": true,
@@ -18,42 +18,34 @@
   "KSE-100": {
    "latest": {
     "date": "2026-12-15",
-    "status": "confirmed",
+    "status": "single-source",
     "close": 170163.52,
     "sources": [
-     "psx",
-     "scstrade",
-     "tradingview"
+     "scstrade"
     ],
     "values": {
-     "scstrade": 170163.52,
-     "psx": 170163.52,
-     "tradingview": 170163.53
+     "scstrade": 170163.52
     },
     "spreadPct": 0
    },
    "written": 0,
-   "singleSourceDays": 30
+   "singleSourceDays": 31
   },
   "KMI-30": {
    "latest": {
     "date": "2026-12-15",
-    "status": "confirmed",
+    "status": "single-source",
     "close": 250959.44,
     "sources": [
-     "psx",
-     "scstrade",
-     "tradingview"
+     "scstrade"
     ],
     "values": {
-     "scstrade": 250959.44,
-     "psx": 250959.44,
-     "tradingview": 250959.44
+     "scstrade": 250959.44
     },
     "spreadPct": 0
    },
    "written": 0,
-   "singleSourceDays": 30
+   "singleSourceDays": 31
   }
  },
  "conflicts": []
