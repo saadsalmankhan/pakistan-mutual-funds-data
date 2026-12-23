@@ -1,13 +1,13 @@
 {
- "checkedAt": "2026-12-22T23:28:35.909Z",
+ "checkedAt": "2026-12-23T21:35:30.730Z",
  "sources": {
   "scstrade": {
    "ok": true,
-   "detail": "62 closes 2026-11-08..2026-12-23"
+   "detail": "64 closes 2026-11-09..2026-12-24"
   },
   "psx": {
-   "ok": true,
-   "detail": "closes for 2026-12-22"
+   "ok": false,
+   "detail": "PSX indices page failed after 8 attempts: fetch failed"
   },
   "tradingview": {
    "ok": true,
@@ -17,43 +17,35 @@
  "indices": {
   "KSE-100": {
    "latest": {
-    "date": "2026-12-22",
-    "status": "confirmed",
-    "close": 167507.72,
+    "date": "2026-12-23",
+    "status": "single-source",
+    "close": 167471.17,
     "sources": [
-     "psx",
-     "scstrade",
-     "tradingview"
+     "scstrade"
     ],
     "values": {
-     "scstrade": 167507.72,
-     "psx": 167507.72,
-     "tradingview": 167507.73
+     "scstrade": 167471.17
     },
     "spreadPct": 0
    },
-   "written": 0,
-   "singleSourceDays": 30
+   "written": 1,
+   "singleSourceDays": 32
   },
   "KMI-30": {
    "latest": {
-    "date": "2026-12-22",
-    "status": "confirmed",
-    "close": 245528.02,
+    "date": "2026-12-23",
+    "status": "single-source",
+    "close": 245441.82,
     "sources": [
-     "psx",
-     "scstrade",
-     "tradingview"
+     "scstrade"
     ],
     "values": {
-     "scstrade": 245528.02,
-     "psx": 245528.02,
-     "tradingview": 245528.03
+     "scstrade": 245441.82
     },
     "spreadPct": 0
    },
-   "written": 0,
-   "singleSourceDays": 30
+   "written": 1,
+   "singleSourceDays": 32
   }
  },
  "conflicts": []
