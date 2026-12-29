@@ -6,7 +6,7 @@
   },
   "12645": {
     "inceptionDate": "Sep 03, 2007",
-    "expenseRatio": 4.66,
+    "expenseRatio": 4.54,
     "managementFee": 3
   },
   "12646": {
@@ -21,7 +21,7 @@
   },
   "12649": {
     "inceptionDate": "Apr 14, 2007",
-    "expenseRatio": 2.02,
+    "expenseRatio": 2.04,
     "managementFee": 1.5
   },
   "12650": {
@@ -36,7 +36,7 @@
   },
   "12653": {
     "inceptionDate": "Mar 13, 2010",
-    "expenseRatio": 0.99,
+    "expenseRatio": 0.93,
     "managementFee": 0
   },
   "12654": {
@@ -51,37 +51,37 @@
   },
   "12657": {
     "inceptionDate": "Nov 01, 2016",
-    "expenseRatio": 1.49,
+    "expenseRatio": 1.63,
     "managementFee": 1.45
   },
   "12658": {
     "inceptionDate": "Sep 12, 2015",
-    "expenseRatio": 0.34,
+    "expenseRatio": 0.38,
     "managementFee": 1.2
   },
   "12659": {
     "inceptionDate": "Sep 12, 2015",
-    "expenseRatio": 0.38,
+    "expenseRatio": 0.41,
     "managementFee": 1.2
   },
   "12660": {
     "inceptionDate": "Sep 12, 2015",
-    "expenseRatio": 0.34,
+    "expenseRatio": 0.36,
     "managementFee": 1.2
   },
   "12661": {
     "inceptionDate": "Jun 11, 2016",
-    "expenseRatio": 0.71,
+    "expenseRatio": 1.03,
     "managementFee": 1.45
   },
   "12662": {
     "inceptionDate": "Jun 11, 2016",
-    "expenseRatio": 0.64,
+    "expenseRatio": 0.66,
     "managementFee": 1.45
   },
   "12664": {
     "inceptionDate": "Oct 12, 2017",
-    "expenseRatio": 0.59,
+    "expenseRatio": 0.6,
     "managementFee": 0.15
   },
   "12668": {
@@ -91,7 +91,7 @@
   },
   "12672": {
     "inceptionDate": "Nov 08, 2016",
-    "expenseRatio": 3.92,
+    "expenseRatio": 3.95,
     "managementFee": 2.5
   },
   "12673": {
@@ -111,7 +111,7 @@
   },
   "12676": {
     "inceptionDate": "Nov 08, 2016",
-    "expenseRatio": 3.63,
+    "expenseRatio": 3.68,
     "managementFee": 2.5
   },
   "12677": {
@@ -121,17 +121,17 @@
   },
   "12678": {
     "inceptionDate": "May 25, 2017",
-    "expenseRatio": 5.49,
+    "expenseRatio": 5.52,
     "managementFee": 3
   },
   "12679": {
     "inceptionDate": "Nov 28, 2022",
-    "expenseRatio": 4.31,
+    "expenseRatio": 4.28,
     "managementFee": 3
   },
   "12680": {
     "inceptionDate": "Jan 17, 2022",
-    "expenseRatio": 2.44,
+    "expenseRatio": 2.64,
     "managementFee": 0.75
   },
   "12681": {
@@ -167,17 +167,17 @@
   "12688": {
     "inceptionDate": "Jan 07, 2019",
     "expenseRatio": 0.33,
-    "managementFee": 0.0624
+    "managementFee": 0.0626
   },
   "12689": {
     "inceptionDate": "Jan 07, 2019",
     "expenseRatio": 0.34,
-    "managementFee": 0.0576
+    "managementFee": 0.0577
   },
   "12690": {
     "inceptionDate": "Jan 07, 2019",
     "expenseRatio": 0.35,
-    "managementFee": 0.0539
+    "managementFee": 0.054
   },
   "12693": {
     "inceptionDate": "Jan 07, 2021",
@@ -187,7 +187,7 @@
   "12695": {
     "inceptionDate": "Nov 23, 2021",
     "expenseRatio": 0.5,
-    "managementFee": 0.3499
+    "managementFee": 0.3502
   },
   "12696": {
     "inceptionDate": "Jun 28, 2007",
@@ -226,13 +226,13 @@
   },
   "12705": {
     "inceptionDate": "Oct 08, 2009",
-    "expenseRatio": 4.25,
+    "expenseRatio": 4.24,
     "managementFee": 3
   },
   "12706": {
     "inceptionDate": "May 29, 2007",
-    "expenseRatio": 1.14,
-    "managementFee": 0.84
+    "expenseRatio": 1.13,
+    "managementFee": 0.83
   },
   "12707": {
     "inceptionDate": "Mar 10, 2011",
@@ -241,7 +241,7 @@
   },
   "12708": {
     "inceptionDate": "Nov 09, 2012",
-    "expenseRatio": 4.37,
+    "expenseRatio": 4.38,
     "managementFee": 3
   },
   "12709": {
@@ -251,13 +251,13 @@
   },
   "12710": {
     "inceptionDate": "Nov 08, 2017",
-    "expenseRatio": 2.88,
+    "expenseRatio": 2.89,
     "managementFee": 2
   },
   "12711": {
     "inceptionDate": "Dec 20, 2021",
     "expenseRatio": 0.96,
-    "managementFee": 0.71
+    "managementFee": 0.7
   },
   "12712": {
     "inceptionDate": "Dec 20, 2021",
@@ -266,7 +266,7 @@
   },
   "12713": {
     "inceptionDate": "Dec 20, 2021",
-    "expenseRatio": 0.81,
+    "expenseRatio": 0.82,
     "managementFee": 0.56
   },
   "12714": {
@@ -286,7 +286,7 @@
   },
   "12717": {
     "inceptionDate": "Sep 05, 2022",
-    "expenseRatio": 4.16,
+    "expenseRatio": 4.23,
     "managementFee": 2.5
   },
   "12718": {
@@ -321,8 +321,8 @@
   },
   "12725": {
     "inceptionDate": "Apr 22, 2006",
-    "expenseRatio": 4.07,
-    "managementFee": 2.53
+    "expenseRatio": 4.06,
+    "managementFee": 2.52
   },
   "12726": {
     "inceptionDate": "Mar 11, 2002",
@@ -331,8 +331,8 @@
   },
   "12727": {
     "inceptionDate": "Jan 24, 2004",
-    "expenseRatio": 3.99,
-    "managementFee": 2.42
+    "expenseRatio": 3.98,
+    "managementFee": 2.09
   },
   "12728": {
     "inceptionDate": "Mar 01, 2003",
@@ -342,7 +342,7 @@
   "12730": {
     "inceptionDate": "Mar 19, 2008",
     "expenseRatio": 1.2,
-    "managementFee": 0.94
+    "managementFee": 0.71
   },
   "12731": {
     "inceptionDate": "Aug 28, 2008",
@@ -356,18 +356,18 @@
   },
   "12737": {
     "inceptionDate": "Jun 19, 2011",
-    "expenseRatio": 1.57,
+    "expenseRatio": 1.58,
     "managementFee": 1.5
   },
   "12743": {
     "inceptionDate": "Apr 10, 2018",
     "expenseRatio": 1.61,
-    "managementFee": 1.48
+    "managementFee": 1.52
   },
   "12744": {
     "inceptionDate": "Aug 20, 2020",
     "expenseRatio": 1.12,
-    "managementFee": 0.9
+    "managementFee": 0.91
   },
   "12745": {
     "inceptionDate": "Jun 11, 2021",
@@ -377,7 +377,7 @@
   "12747": {
     "inceptionDate": "Jun 29, 2022",
     "expenseRatio": 3.95,
-    "managementFee": 2.7
+    "managementFee": 2.69
   },
   "12758": {
     "inceptionDate": "Jun 27, 2007",
@@ -416,7 +416,7 @@
   },
   "12766": {
     "inceptionDate": "Jun 28, 2009",
-    "expenseRatio": 4.22,
+    "expenseRatio": 4.21,
     "managementFee": 3
   },
   "12767": {
@@ -456,12 +456,12 @@
   },
   "12787": {
     "inceptionDate": "Nov 23, 2018",
-    "expenseRatio": 4.97,
+    "expenseRatio": 4.96,
     "managementFee": 2
   },
   "12788": {
     "inceptionDate": "Mar 29, 2019",
-    "expenseRatio": 1.25,
+    "expenseRatio": 1.26,
     "managementFee": 0.04
   },
   "12789": {
@@ -531,7 +531,7 @@
   },
   "12804": {
     "inceptionDate": "Dec 19, 2016",
-    "expenseRatio": 9.4,
+    "expenseRatio": 9.42,
     "managementFee": 3
   },
   "12805": {
@@ -551,7 +551,7 @@
   },
   "12808": {
     "inceptionDate": "May 09, 1983",
-    "expenseRatio": 4.07,
+    "expenseRatio": 4.08,
     "managementFee": 3
   },
   "12809": {
@@ -566,7 +566,7 @@
   },
   "12811": {
     "inceptionDate": "Feb 20, 2018",
-    "expenseRatio": 5.18,
+    "expenseRatio": 5.17,
     "managementFee": 3
   },
   "12813": {
@@ -581,7 +581,7 @@
   },
   "12817": {
     "inceptionDate": "Aug 08, 2003",
-    "expenseRatio": 4.03,
+    "expenseRatio": 4.04,
     "managementFee": 3
   },
   "12818": {
@@ -606,7 +606,7 @@
   },
   "12824": {
     "inceptionDate": "Feb 10, 2010",
-    "expenseRatio": 1.95,
+    "expenseRatio": 1.96,
     "managementFee": 1.5
   },
   "12826": {
@@ -646,7 +646,7 @@
   },
   "12837": {
     "inceptionDate": "Nov 30, 2016",
-    "expenseRatio": 4.41,
+    "expenseRatio": 4.39,
     "managementFee": 3
   },
   "12838": {
@@ -666,7 +666,7 @@
   },
   "12843": {
     "inceptionDate": "Apr 18, 2016",
-    "expenseRatio": 4.54,
+    "expenseRatio": 4.53,
     "managementFee": 3
   },
   "12845": {
@@ -686,7 +686,7 @@
   },
   "12855": {
     "inceptionDate": "Oct 29, 2022",
-    "expenseRatio": 1.91,
+    "expenseRatio": 1.92,
     "managementFee": 1.5
   },
   "12860": {
@@ -711,17 +711,17 @@
   },
   "12864": {
     "inceptionDate": "Oct 06, 2017",
-    "expenseRatio": 4.65,
+    "expenseRatio": 4.63,
     "managementFee": 3
   },
   "12865": {
     "inceptionDate": "Oct 06, 2020",
-    "expenseRatio": 1.11,
+    "expenseRatio": 1.14,
     "managementFee": 0.5
   },
   "12870": {
     "inceptionDate": "Mar 04, 2014",
-    "expenseRatio": 3.8,
+    "expenseRatio": 3.79,
     "managementFee": 0
   },
   "12871": {
@@ -731,12 +731,12 @@
   },
   "12879": {
     "inceptionDate": "Apr 19, 2004",
-    "expenseRatio": 5.13,
+    "expenseRatio": 5.11,
     "managementFee": 3
   },
   "12880": {
     "inceptionDate": "Oct 10, 2005",
-    "expenseRatio": 0.45,
+    "expenseRatio": 0.46,
     "managementFee": 0.27
   },
   "12881": {
@@ -746,7 +746,7 @@
   },
   "12882": {
     "inceptionDate": "Jul 24, 2006",
-    "expenseRatio": 4.78,
+    "expenseRatio": 4.75,
     "managementFee": 2.5
   },
   "12883": {
@@ -756,12 +756,12 @@
   },
   "12884": {
     "inceptionDate": "Dec 13, 2010",
-    "expenseRatio": 0.51,
+    "expenseRatio": 0.52,
     "managementFee": 0.46
   },
   "12885": {
     "inceptionDate": "Jul 05, 2013",
-    "expenseRatio": 0.79,
+    "expenseRatio": 0.8,
     "managementFee": 0.68
   },
   "12886": {
@@ -796,7 +796,7 @@
   },
   "12900": {
     "inceptionDate": "Dec 22, 2020",
-    "expenseRatio": 0.51,
+    "expenseRatio": 0.45,
     "managementFee": 0
   },
   "12903": {
@@ -861,12 +861,12 @@
   },
   "12920": {
     "inceptionDate": "Jan 20, 2006",
-    "expenseRatio": 3.5,
+    "expenseRatio": 3.52,
     "managementFee": 3
   },
   "12921": {
     "inceptionDate": "Feb 19, 2007",
-    "expenseRatio": 3.5,
+    "expenseRatio": 4.08,
     "managementFee": 1.25
   },
   "12922": {
@@ -876,7 +876,7 @@
   },
   "12923": {
     "inceptionDate": "Nov 08, 2007",
-    "expenseRatio": 3.55,
+    "expenseRatio": 3.53,
     "managementFee": 2.25
   },
   "12924": {
@@ -886,12 +886,12 @@
   },
   "12925": {
     "inceptionDate": "Jul 24, 2010",
-    "expenseRatio": 1.85,
+    "expenseRatio": 1.86,
     "managementFee": 1.5
   },
   "12927": {
     "inceptionDate": "Dec 13, 2010",
-    "expenseRatio": 0.5,
+    "expenseRatio": 0.49,
     "managementFee": 0.3
   },
   "12928": {
@@ -901,17 +901,17 @@
   },
   "12929": {
     "inceptionDate": "May 09, 2011",
-    "expenseRatio": 4.21,
+    "expenseRatio": 4.2,
     "managementFee": 3
   },
   "12930": {
     "inceptionDate": "Sep 26, 2011",
-    "expenseRatio": 4.18,
+    "expenseRatio": 4.19,
     "managementFee": 3
   },
   "12932": {
     "inceptionDate": "May 29, 2014",
-    "expenseRatio": 4.2,
+    "expenseRatio": 4.19,
     "managementFee": 3
   },
   "12933": {
@@ -936,22 +936,22 @@
   },
   "12946": {
     "inceptionDate": "Jul 02, 2018",
-    "expenseRatio": 4.99,
+    "expenseRatio": 4.95,
     "managementFee": 3
   },
   "12951": {
     "inceptionDate": "Jul 02, 2018",
-    "expenseRatio": 4.65,
+    "expenseRatio": 4.62,
     "managementFee": 3
   },
   "12952": {
     "inceptionDate": "Jan 18, 2022",
-    "expenseRatio": 1.99,
+    "expenseRatio": 1.98,
     "managementFee": 1.5
   },
   "12954": {
     "inceptionDate": "Dec 15, 2011",
-    "expenseRatio": 3.95,
+    "expenseRatio": 4.52,
     "managementFee": 2.5
   },
   "12955": {
@@ -961,22 +961,22 @@
   },
   "12956": {
     "inceptionDate": "Dec 15, 2011",
-    "expenseRatio": 1.34,
+    "expenseRatio": 1.35,
     "managementFee": 1.05
   },
   "12957": {
     "inceptionDate": "Dec 15, 2011",
-    "expenseRatio": 4.41,
+    "expenseRatio": 4.37,
     "managementFee": 2.5
   },
   "12958": {
     "inceptionDate": "Dec 15, 2011",
-    "expenseRatio": 2.12,
+    "expenseRatio": 2.11,
     "managementFee": 1.25
   },
   "12959": {
     "inceptionDate": "Dec 15, 2011",
-    "expenseRatio": 1.95,
+    "expenseRatio": 1.93,
     "managementFee": 1
   },
   "12963": {
@@ -1086,7 +1086,7 @@
   },
   "13027": {
     "inceptionDate": "Nov 13, 2009",
-    "expenseRatio": 4,
+    "expenseRatio": 4.01,
     "managementFee": 3
   },
   "13028": {
@@ -1096,12 +1096,12 @@
   },
   "13029": {
     "inceptionDate": "Oct 10, 2011",
-    "expenseRatio": 2.81,
+    "expenseRatio": 3.49,
     "managementFee": 2.25
   },
   "13030": {
     "inceptionDate": "Oct 10, 2011",
-    "expenseRatio": 2.36,
+    "expenseRatio": 2.93,
     "managementFee": 2.25
   },
   "13031": {
@@ -1151,8 +1151,8 @@
   },
   "13043": {
     "inceptionDate": "May 16, 2022",
-    "expenseRatio": 1.63,
-    "managementFee": 1.11
+    "expenseRatio": 0.69,
+    "managementFee": 0.5
   },
   "13044": {
     "inceptionDate": "Jun 19, 2015",
@@ -1212,12 +1212,12 @@
   "13055": {
     "inceptionDate": "Jan 22, 2007",
     "expenseRatio": 3.39,
-    "managementFee": 2.45
+    "managementFee": 2.46
   },
   "13056": {
     "inceptionDate": "Oct 29, 2007",
     "expenseRatio": 1.59,
-    "managementFee": 1.21
+    "managementFee": 1.2
   },
   "13057": {
     "inceptionDate": "Oct 29, 2007",
@@ -1241,7 +1241,7 @@
   },
   "13061": {
     "inceptionDate": "Aug 20, 2010",
-    "expenseRatio": 4.02,
+    "expenseRatio": 4.03,
     "managementFee": 2.73
   },
   "13062": {
@@ -1276,7 +1276,7 @@
   },
   "13081": {
     "inceptionDate": "Feb 14, 2018",
-    "expenseRatio": 3.78,
+    "expenseRatio": 3.79,
     "managementFee": 3
   },
   "13082": {
@@ -1302,7 +1302,7 @@
   "13094": {
     "inceptionDate": "Jan 10, 2023",
     "expenseRatio": 0.26,
-    "managementFee": 0.01
+    "managementFee": 0.03
   },
   "13095": {
     "inceptionDate": "Jan 10, 2023",
@@ -1346,22 +1346,22 @@
   },
   "13104": {
     "inceptionDate": "Oct 30, 2008",
-    "expenseRatio": 2.06,
+    "expenseRatio": 2.07,
     "managementFee": 2
   },
   "13105": {
     "inceptionDate": "Oct 28, 2008",
-    "expenseRatio": 2.11,
+    "expenseRatio": 2.12,
     "managementFee": 0.7
   },
   "13106": {
     "inceptionDate": "Oct 28, 2008",
-    "expenseRatio": 2.38,
+    "expenseRatio": 2.39,
     "managementFee": 2
   },
   "13107": {
     "inceptionDate": "Mar 16, 2006",
-    "expenseRatio": 1.34,
+    "expenseRatio": 1.35,
     "managementFee": 1.5
   },
   "13109": {
@@ -1371,22 +1371,22 @@
   },
   "13116": {
     "inceptionDate": "Jul 28, 2011",
-    "expenseRatio": 1.6,
+    "expenseRatio": 1.61,
     "managementFee": 1.1
   },
   "13118": {
     "inceptionDate": "May 07, 2012",
-    "expenseRatio": 1.2,
+    "expenseRatio": 1.21,
     "managementFee": 0.5
   },
   "13119": {
     "inceptionDate": "Dec 07, 2021",
-    "expenseRatio": 2.88,
+    "expenseRatio": 2.89,
     "managementFee": 0.1
   },
   "13121": {
     "inceptionDate": "Sep 22, 2022",
-    "expenseRatio": 3.71,
+    "expenseRatio": 3.69,
     "managementFee": 2.5
   },
   "13124": {
@@ -1551,7 +1551,7 @@
   },
   "14338": {
     "inceptionDate": "Aug 02, 2023",
-    "expenseRatio": 1.21,
+    "expenseRatio": 1.22,
     "managementFee": 1
   },
   "14339": {
@@ -1561,12 +1561,12 @@
   },
   "14340": {
     "inceptionDate": "Sep 26, 2023",
-    "expenseRatio": 0.26,
+    "expenseRatio": 0.28,
     "managementFee": 0
   },
   "14342": {
     "inceptionDate": "Aug 21, 2023",
-    "expenseRatio": 1.13,
+    "expenseRatio": 1.48,
     "managementFee": 0.2
   },
   "14347": {
@@ -1631,7 +1631,7 @@
   },
   "14544": {
     "inceptionDate": "Dec 14, 2023",
-    "expenseRatio": 1.06,
+    "expenseRatio": 1.05,
     "managementFee": 0
   },
   "14555": {
@@ -1641,7 +1641,7 @@
   },
   "14558": {
     "inceptionDate": "Dec 14, 2023",
-    "expenseRatio": 0.71,
+    "expenseRatio": 0.72,
     "managementFee": 0
   },
   "14561": {
@@ -1672,7 +1672,7 @@
   "14576": {
     "inceptionDate": "Feb 27, 2024",
     "expenseRatio": 4.29,
-    "managementFee": 3.01
+    "managementFee": 3
   },
   "14578": {
     "inceptionDate": "Dec 20, 2023",
@@ -1701,7 +1701,7 @@
   },
   "14601": {
     "inceptionDate": "Mar 13, 2024",
-    "expenseRatio": 1.51,
+    "expenseRatio": 1.52,
     "managementFee": 1.25
   },
   "14609": {
@@ -1751,12 +1751,12 @@
   },
   "14630": {
     "inceptionDate": "Dec 14, 2023",
-    "expenseRatio": 0.74,
+    "expenseRatio": 1.46,
     "managementFee": 0
   },
   "14632": {
     "inceptionDate": "Dec 14, 2023",
-    "expenseRatio": 0.7,
+    "expenseRatio": 0.69,
     "managementFee": 0
   },
   "14638": {
@@ -1811,7 +1811,7 @@
   },
   "14692": {
     "inceptionDate": "Jul 22, 2024",
-    "expenseRatio": 3.56,
+    "expenseRatio": 3.55,
     "managementFee": 0.55
   },
   "14699": {
@@ -1831,12 +1831,12 @@
   },
   "14708": {
     "inceptionDate": "Aug 22, 2024",
-    "expenseRatio": 2.2,
+    "expenseRatio": 2.26,
     "managementFee": 1.5
   },
   "14709": {
     "inceptionDate": "Aug 28, 2024",
-    "expenseRatio": 4.49,
+    "expenseRatio": 4.47,
     "managementFee": 3
   },
   "14718": {
@@ -1861,7 +1861,7 @@
   },
   "14751": {
     "inceptionDate": "Nov 12, 2024",
-    "expenseRatio": 0.34,
+    "expenseRatio": 0.35,
     "managementFee": 0.72
   },
   "14763": {
@@ -1887,7 +1887,7 @@
   "14811": {
     "inceptionDate": "Mar 06, 2025",
     "expenseRatio": 0.55,
-    "managementFee": 0.19
+    "managementFee": 0.18
   },
   "14817": {
     "inceptionDate": "Mar 10, 2025",
@@ -1926,7 +1926,7 @@
   },
   "14855": {
     "inceptionDate": "Feb 10, 2025",
-    "expenseRatio": 4.51,
+    "expenseRatio": 4.56,
     "managementFee": 2.75
   },
   "14858": {
@@ -1986,7 +1986,7 @@
   },
   "14907": {
     "inceptionDate": "May 26, 2025",
-    "expenseRatio": 2.71,
+    "expenseRatio": 2.73,
     "managementFee": 2
   },
   "14908": {
@@ -2001,7 +2001,7 @@
   },
   "14913": {
     "inceptionDate": "Sep 03, 2025",
-    "expenseRatio": 2.72,
+    "expenseRatio": 2.71,
     "managementFee": 1.15
   },
   "14919": {
@@ -2022,11 +2022,11 @@
   "14928": {
     "inceptionDate": "Sep 25, 2025",
     "expenseRatio": 2.58,
-    "managementFee": 1.87
+    "managementFee": 1.88
   },
   "14950": {
     "inceptionDate": "Nov 10, 2025",
-    "expenseRatio": 1.04,
+    "expenseRatio": 1.05,
     "managementFee": 0.1
   },
   "14951": {
@@ -2036,12 +2036,12 @@
   },
   "14952": {
     "inceptionDate": "Nov 10, 2025",
-    "expenseRatio": 2.5,
+    "expenseRatio": 2.49,
     "managementFee": 1.5
   },
   "14953": {
     "inceptionDate": "Nov 10, 2025",
-    "expenseRatio": 3.07,
+    "expenseRatio": 3.06,
     "managementFee": 1.5
   },
   "14965": {
@@ -2106,7 +2106,7 @@
   },
   "15007": {
     "inceptionDate": "Dec 22, 2025",
-    "expenseRatio": 0.52,
+    "expenseRatio": 0.54,
     "managementFee": 0
   },
   "15008": {
@@ -2161,12 +2161,12 @@
   },
   "15029": {
     "inceptionDate": "Jan 14, 2026",
-    "expenseRatio": 0.7,
+    "expenseRatio": 0.72,
     "managementFee": 0.3
   },
   "15030": {
     "inceptionDate": "Jan 14, 2026",
-    "expenseRatio": 0.69,
+    "expenseRatio": 0.71,
     "managementFee": 0.3
   },
   "15031": {
@@ -2177,12 +2177,12 @@
   "15033": {
     "inceptionDate": "Jan 20, 2026",
     "expenseRatio": 0.3,
-    "managementFee": 0.0773
+    "managementFee": 0.1
   },
   "15036": {
     "inceptionDate": "Jan 16, 2026",
     "expenseRatio": 0.73,
-    "managementFee": 0.45
+    "managementFee": 0.9
   },
   "15040": {
     "inceptionDate": "Jan 22, 2026",
@@ -2227,7 +2227,7 @@
   "15068": {
     "inceptionDate": "Mar 05, 2026",
     "expenseRatio": 0.33,
-    "managementFee": 0.15
+    "managementFee": 0.16
   },
   "15069": {
     "inceptionDate": "Mar 03, 2026",
@@ -2236,7 +2236,7 @@
   },
   "15071": {
     "inceptionDate": "Mar 05, 2026",
-    "expenseRatio": 0.16,
+    "expenseRatio": 0.15,
     "managementFee": 0
   },
   "15074": {
@@ -2246,7 +2246,7 @@
   },
   "15075": {
     "inceptionDate": "Mar 04, 2026",
-    "expenseRatio": 0.37,
+    "expenseRatio": 0.4,
     "managementFee": 0
   },
   "15077": {
@@ -2256,12 +2256,12 @@
   },
   "15086": {
     "inceptionDate": "Apr 01, 2026",
-    "expenseRatio": 5.03,
+    "expenseRatio": 5.04,
     "managementFee": 3
   },
   "15087": {
     "inceptionDate": "Apr 01, 2026",
-    "expenseRatio": 6.33,
+    "expenseRatio": 6.32,
     "managementFee": 3
   },
   "15094": {
@@ -2276,12 +2276,12 @@
   },
   "15106": {
     "inceptionDate": "Mar 12, 2026",
-    "expenseRatio": 0.69,
+    "expenseRatio": 0.7,
     "managementFee": 0
   },
   "15107": {
     "inceptionDate": "Mar 12, 2026",
-    "expenseRatio": 0.58,
+    "expenseRatio": 0.59,
     "managementFee": 0
   },
   "15112": {
@@ -2296,23 +2296,23 @@
   },
   "15114": {
     "inceptionDate": "May 04, 2026",
-    "expenseRatio": 1.69,
+    "expenseRatio": 1.7,
     "managementFee": 1
   },
   "15118": {
     "inceptionDate": "May 08, 2026",
     "expenseRatio": 3.89,
-    "managementFee": 1.9199
+    "managementFee": 1.9237
   },
   "15119": {
     "inceptionDate": "May 08, 2026",
     "expenseRatio": 0.64,
-    "managementFee": 0.52
+    "managementFee": 0.39
   },
   "15121": {
     "inceptionDate": "May 08, 2026",
     "expenseRatio": 0.74,
-    "managementFee": 0.24
+    "managementFee": 0.1953
   },
   "15124": {
     "inceptionDate": "May 11, 2026",
@@ -2361,7 +2361,7 @@
   },
   "15157": {
     "inceptionDate": "Jun 10, 2026",
-    "expenseRatio": 2.51,
+    "expenseRatio": 1.55,
     "managementFee": 1.49
   },
   "15161": {
@@ -2381,12 +2381,12 @@
   },
   "15172": {
     "inceptionDate": "Jul 02, 2026",
-    "expenseRatio": 5.61,
+    "expenseRatio": 5.6,
     "managementFee": 3
   },
   "15173": {
     "inceptionDate": "Jul 02, 2026",
-    "expenseRatio": 5.96,
+    "expenseRatio": 5.95,
     "managementFee": 3
   },
   "15174": {
@@ -2407,7 +2407,7 @@
   "15178": {
     "inceptionDate": "Jul 07, 2026",
     "expenseRatio": 0.34,
-    "managementFee": 0.18
+    "managementFee": 0.17
   },
   "15179": {
     "inceptionDate": "Jul 08, 2026",
@@ -2506,7 +2506,7 @@
   },
   "15228": {
     "inceptionDate": "Aug 17, 2026",
-    "expenseRatio": 2.62,
+    "expenseRatio": 2.63,
     "managementFee": 1.8
   },
   "15231": {
@@ -2546,7 +2546,7 @@
   },
   "15244": {
     "inceptionDate": "Sep 11, 2026",
-    "expenseRatio": 2.67,
+    "expenseRatio": 2.66,
     "managementFee": 1.5
   },
   "15245": {
@@ -2561,7 +2561,7 @@
   },
   "15249": {
     "inceptionDate": "Sep 18, 2026",
-    "expenseRatio": 0.49,
+    "expenseRatio": 0.54,
     "managementFee": 0
   },
   "15251": {
@@ -2606,7 +2606,7 @@
   },
   "15267": {
     "inceptionDate": "Oct 15, 2026",
-    "expenseRatio": 0.2,
+    "expenseRatio": 0.19,
     "managementFee": 0
   },
   "15268": {
@@ -2616,12 +2616,12 @@
   },
   "15269": {
     "inceptionDate": "Oct 15, 2026",
-    "expenseRatio": 2.62,
+    "expenseRatio": 2.69,
     "managementFee": 0
   },
   "15270": {
     "inceptionDate": "Oct 15, 2026",
-    "expenseRatio": 0.23,
+    "expenseRatio": 0.24,
     "managementFee": 0.08
   },
   "15272": {
@@ -2647,12 +2647,12 @@
   "15278": {
     "inceptionDate": "Oct 29, 2026",
     "expenseRatio": 0.99,
-    "managementFee": 0
+    "managementFee": 0.1
   },
   "15280": {
     "inceptionDate": "Oct 30, 2026",
-    "expenseRatio": 0.14,
-    "managementFee": 0
+    "expenseRatio": 0.16,
+    "managementFee": 0.02
   },
   "15281": {
     "inceptionDate": "Oct 30, 2026",
@@ -2683,11 +2683,6 @@
     "inceptionDate": "Nov 04, 2026",
     "expenseRatio": 0.3,
     "managementFee": 0.13
-  },
-  "15287": {
-    "inceptionDate": "Nov 05, 2026",
-    "expenseRatio": 0.19,
-    "managementFee": 0
   },
   "15288": {
     "inceptionDate": "Nov 03, 2026",
@@ -2781,7 +2776,7 @@
   },
   "15311": {
     "inceptionDate": "Nov 19, 2026",
-    "expenseRatio": 2.37,
+    "expenseRatio": 2.25,
     "managementFee": 0.77
   },
   "15312": {
@@ -2811,13 +2806,13 @@
   },
   "15318": {
     "inceptionDate": "Nov 30, 2026",
-    "expenseRatio": 0.28,
+    "expenseRatio": 0.3,
     "managementFee": 0.15
   },
   "15319": {
     "inceptionDate": "Nov 30, 2026",
-    "expenseRatio": 0.67,
-    "managementFee": 0.45
+    "expenseRatio": 0.65,
+    "managementFee": 0.43
   },
   "15320": {
     "inceptionDate": "Nov 30, 2026",
@@ -2876,7 +2871,7 @@
   },
   "15331": {
     "inceptionDate": "Dec 11, 2026",
-    "expenseRatio": 2.16,
+    "expenseRatio": 2.17,
     "managementFee": 1.5
   },
   "15332": {
@@ -2891,7 +2886,7 @@
   },
   "15334": {
     "inceptionDate": "Dec 14, 2026",
-    "expenseRatio": 0.18,
+    "expenseRatio": 0.17,
     "managementFee": 0
   },
   "15335": {
@@ -2901,7 +2896,7 @@
   },
   "15336": {
     "inceptionDate": "Dec 17, 2026",
-    "expenseRatio": 0,
+    "expenseRatio": 0.15,
     "managementFee": 0
   },
   "15337": {
@@ -2941,7 +2936,7 @@
   },
   "15344": {
     "inceptionDate": "Dec 16, 2026",
-    "expenseRatio": 0.93,
+    "expenseRatio": 0.79,
     "managementFee": 0
   },
   "15345": {
@@ -2971,8 +2966,8 @@
   },
   "15350": {
     "inceptionDate": "Dec 21, 2026",
-    "expenseRatio": 0.73,
-    "managementFee": 0.51
+    "expenseRatio": 0.65,
+    "managementFee": 0.45
   },
   "15351": {
     "inceptionDate": "Dec 14, 2026",
@@ -2991,23 +2986,23 @@
   },
   "15354": {
     "inceptionDate": "Dec 14, 2026",
-    "expenseRatio": 0,
+    "expenseRatio": 0.17,
     "managementFee": 0
   },
   "15355": {
     "inceptionDate": "Dec 14, 2026",
-    "expenseRatio": 0,
+    "expenseRatio": 0.18,
     "managementFee": 0
   },
   "15356": {
     "inceptionDate": "Dec 14, 2026",
-    "expenseRatio": 0,
+    "expenseRatio": 0.18,
     "managementFee": 0
   },
   "15357": {
     "inceptionDate": "Dec 21, 2026",
     "expenseRatio": 0.99,
-    "managementFee": 0
+    "managementFee": 0.1
   },
   "15358": {
     "inceptionDate": "Dec 21, 2026",
@@ -3021,16 +3016,31 @@
   },
   "15360": {
     "inceptionDate": "Dec 28, 2026",
-    "expenseRatio": 0,
+    "expenseRatio": 0.15,
     "managementFee": 0
   },
   "15361": {
     "inceptionDate": "Dec 28, 2026",
-    "expenseRatio": 0,
+    "expenseRatio": 0.05,
     "managementFee": 0
   },
   "15362": {
     "inceptionDate": "Dec 28, 2026",
+    "expenseRatio": 0.05,
+    "managementFee": 0
+  },
+  "15363": {
+    "inceptionDate": "Dec 24, 2026",
+    "expenseRatio": 0.16,
+    "managementFee": 0.01
+  },
+  "15364": {
+    "inceptionDate": "Dec 28, 2026",
+    "expenseRatio": 0,
+    "managementFee": 0
+  },
+  "15365": {
+    "inceptionDate": "Dec 29, 2026",
     "expenseRatio": 0,
     "managementFee": 0
   }
